@@ -1,6 +1,10 @@
 
 # Rideau Canal Monitoring System
+## Video Demonstration
 
+The video demonstrates the end-to-end implementation of the Rideau Canal Monitoring System, including Python sensor simulation, Azure IoT Hub, Stream Analytics, Cosmos DB, Blob Storage, Azure App Service and the live monitoring dashboard.
+
+[Watch the Project Video Demonstration](https://youtu.be/j1lSsjD655M)
 ## Project Overview
 
 The Rideau Canal Monitoring System is a cloud-based IoT monitoring solution developed using Microsoft Azure. The system simulates environmental sensor readings, processes streaming data, stores aggregated results, and displays information through a web dashboard.
